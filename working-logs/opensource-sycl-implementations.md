@@ -148,7 +148,7 @@ Run
 ./ex
 ```
 
-## 2 Intel oneAPI DPC++
+## 2 [Intel oneAPI DPC++](https://github.com/intel/llvm)
 
 Clone only the `sycl-mlir` branch
 
