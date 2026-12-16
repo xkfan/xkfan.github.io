@@ -1,5 +1,7 @@
 [Github Pages](https://xkfan.github.io/github-pages)
 
+[Working Logs](https://xkfan.github.io/working-logs/index)
+
 [vs code快捷键](https://xkfan.github.io/vs-code-shortcuts)
 
 [Ubuntu Install Windows Fonts](https://xkfan.github.io/ubuntu-install-windows-fonts)
