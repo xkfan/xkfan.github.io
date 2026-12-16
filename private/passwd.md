@@ -1,3 +1,7 @@
+## Nintendo
+account: fanxiaokang87@163.com
+passwd:  nPasswd87
+
 ## gitee
 url:     https://www.gitee.com
 account: xkfan87
@@ -118,6 +122,10 @@ passwd:  xmPasswd87
 account: vbridge87@163.com
 passwd:  vPasswd87
 mobile:  15027264763
+
+## vpn https://gw-2.smjc2.com
+email:  vbridge87@163.com
+passwd: gwPasswd87
 
 ## lightwan
 id:      212920001
